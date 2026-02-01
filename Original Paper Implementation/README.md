@@ -1,3 +1,7 @@
+Original code can be found at https://github.com/lxuniverse/gdpa
+
+Original code can be found at https://github.com/lxuniverse/gdpa
+
 # Generative Dynamic Patch Attack
 
 This reposityory contains the PyTorch implementation of our paper "Generative Dynamic Patch Attack".
@@ -72,3 +76,5 @@ If you find this repository useful, please cite our paper:
     year={2021}
 }
 ```
+
+
